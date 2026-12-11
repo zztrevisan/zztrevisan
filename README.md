@@ -2,8 +2,7 @@
 <p align="center">Software developer · São Paulo, Brazil</p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/trevisanz/">LinkedIn</a> &nbsp; · &nbsp;
-  <a href="">Portifolio</a>
+  <a href="https://www.linkedin.com/in/trevisanz/">LinkedIn</a> &nbsp; 
 </p>
 
 
